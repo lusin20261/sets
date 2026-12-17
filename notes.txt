@@ -7,6 +7,8 @@ rm -rf ~/alu*
 rm -rf ~/esc*
 rm -rf ~/Escritorio
 mkdir ~/Escritorio
+rm -rf -y ~/Al*
+mkdir ~/Alumnos
 rm -rf ~/4*
 rm -rf ~/5*
 rm -rf ~/6*
